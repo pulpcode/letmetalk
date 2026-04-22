@@ -1,0 +1,59 @@
+[[sources]]
+source_id = "langchain_python_v1_docs"
+framework = "langchain"
+language = "python"
+version = "v1"
+doc_type = "docs"
+authority_score = 1.0
+enabled = true
+seed_urls = [
+  "https://docs.langchain.com/oss/python/langchain/overview",
+]
+
+[[sources]]
+source_id = "langchain_python_v1_migration"
+framework = "langchain"
+language = "python"
+version = "v1"
+doc_type = "migration"
+authority_score = 1.0
+enabled = true
+seed_urls = [
+  "https://docs.langchain.com/oss/python/migrate/langchain-v1",
+]
+
+[[sources]]
+source_id = "langgraph_python_v1_docs"
+framework = "langgraph"
+language = "python"
+version = "v1"
+doc_type = "docs"
+authority_score = 1.0
+enabled = true
+seed_urls = [
+  "https://docs.langchain.com/oss/python/langgraph/overview",
+]
+
+[[sources]]
+source_id = "milvus_docs"
+framework = "milvus"
+language = "python"
+version = "v2"
+doc_type = "docs"
+authority_score = 0.95
+enabled = true
+seed_urls = [
+  "https://milvus.io/docs/",
+]
+
+[[sources]]
+source_id = "openai_api_docs"
+framework = "openai"
+language = "python"
+version = "current"
+doc_type = "docs"
+authority_score = 1.0
+enabled = true
+seed_urls = [
+  "https://developers.openai.com/api/docs",
+]
